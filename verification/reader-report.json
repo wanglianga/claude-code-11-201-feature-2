@@ -1,0 +1,3391 @@
+{
+  "generatedAt": "2026-12-12T05:47:39.295Z",
+  "readerUrl": "http://127.0.0.1:4173/reader.html",
+  "browser": "Playwright Chromium (headless), viewport 800x680, CPU throttling x4",
+  "budgets": {
+    "maxCards": 36,
+    "maxWidthRequests": 110,
+    "readyMs": 250,
+    "paintMs": 150,
+    "topTolerancePx": 4
+  },
+  "totalChecks": 101,
+  "passedChecks": 101,
+  "failedChecks": 0,
+  "sessions": [
+    {
+      "timing": "at-narrow-jump",
+      "prepareCounts": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      },
+      "framesAroundAmendment": {
+        "before": {
+          "width": 340,
+          "lockedBar": 70,
+          "lines": [
+            [
+              69,
+              70
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              73,
+              74
+            ],
+            [
+              75,
+              76
+            ],
+            [
+              77,
+              78
+            ],
+            [
+              79,
+              80
+            ]
+          ],
+          "generation": "initial"
+        },
+        "after": {
+          "width": 340,
+          "lockedBar": 70,
+          "lines": [
+            [
+              70,
+              71
+            ],
+            [
+              72,
+              73
+            ],
+            [
+              74,
+              75
+            ],
+            [
+              76,
+              77
+            ],
+            [
+              78,
+              79
+            ],
+            [
+              80,
+              81
+            ]
+          ],
+          "generation": "amended"
+        }
+      },
+      "prepareLog": [
+        {
+          "seq": 1,
+          "reason": "opening",
+          "width": 660,
+          "line": 0,
+          "lockedBar": 1,
+          "generation": "initial",
+          "wall": 344.30000000447035
+        },
+        {
+          "seq": 2,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "initial",
+          "wall": 456.5
+        },
+        {
+          "seq": 3,
+          "reason": "width",
+          "width": 340,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "initial",
+          "wall": 555.7000000029802
+        },
+        {
+          "seq": 4,
+          "reason": "jump",
+          "width": 340,
+          "line": 34,
+          "lockedBar": 70,
+          "generation": "initial",
+          "wall": 628.8999999985099
+        },
+        {
+          "seq": 5,
+          "reason": "amendment",
+          "width": 340,
+          "line": 34,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 695.8999999985099
+        },
+        {
+          "seq": 6,
+          "reason": "width",
+          "width": 660,
+          "line": 36,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 726.3000000044703
+        },
+        {
+          "seq": 7,
+          "reason": "jump",
+          "width": 340,
+          "line": 36,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 796.8999999985099
+        },
+        {
+          "seq": 8,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 834.6000000014901
+        },
+        {
+          "seq": 9,
+          "reason": "jump",
+          "width": 660,
+          "line": 1,
+          "lockedBar": 4,
+          "generation": "amended",
+          "wall": 914.3000000044703
+        },
+        {
+          "seq": 10,
+          "reason": "jump",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 992.3000000044703
+        },
+        {
+          "seq": 11,
+          "reason": "jump",
+          "width": 340,
+          "line": 35,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1056.8999999985099
+        },
+        {
+          "seq": 12,
+          "reason": "jump",
+          "width": 340,
+          "line": 2,
+          "lockedBar": 4,
+          "generation": "amended",
+          "wall": 1112.3999999985099
+        },
+        {
+          "seq": 13,
+          "reason": "jump",
+          "width": 340,
+          "line": 35,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1178.8000000044703
+        },
+        {
+          "seq": 14,
+          "reason": "jump",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1225.3000000044703
+        },
+        {
+          "seq": 15,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1291.6000000014901
+        },
+        {
+          "seq": 16,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "amended",
+          "wall": 1362.1000000014901
+        },
+        {
+          "seq": 17,
+          "reason": "paging",
+          "width": 660,
+          "line": 2,
+          "lockedBar": 7,
+          "generation": "amended",
+          "wall": 1411.5
+        },
+        {
+          "seq": 18,
+          "reason": "paging",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 11,
+          "generation": "amended",
+          "wall": 1458
+        },
+        {
+          "seq": 19,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "amended",
+          "wall": 1497.8999999985099
+        },
+        {
+          "seq": 20,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1568
+        },
+        {
+          "seq": 21,
+          "reason": "paging",
+          "width": 660,
+          "line": 19,
+          "lockedBar": 74,
+          "generation": "amended",
+          "wall": 1625.7000000029802
+        },
+        {
+          "seq": 22,
+          "reason": "paging",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1664.8999999985099
+        },
+        {
+          "seq": 23,
+          "reason": "jump",
+          "width": 660,
+          "line": 0,
+          "lockedBar": 1,
+          "generation": "amended",
+          "wall": 1810.1000000014901
+        },
+        {
+          "seq": 24,
+          "reason": "jump",
+          "width": 660,
+          "line": 24,
+          "lockedBar": 96,
+          "generation": "amended",
+          "wall": 1966.1000000014901
+        }
+      ]
+    },
+    {
+      "timing": "after-wide-read",
+      "prepareCounts": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      },
+      "framesAroundAmendment": {
+        "before": {
+          "width": 660,
+          "lockedBar": 70,
+          "lines": [
+            [
+              69,
+              70,
+              71,
+              72
+            ],
+            [
+              73,
+              74,
+              75,
+              76
+            ],
+            [
+              77,
+              78,
+              79,
+              80
+            ],
+            [
+              81,
+              82,
+              83,
+              84
+            ],
+            [
+              85,
+              86,
+              87,
+              88
+            ],
+            [
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "generation": "initial"
+        },
+        "after": {
+          "width": 660,
+          "lockedBar": 70,
+          "lines": [
+            [
+              70,
+              71,
+              72,
+              73
+            ],
+            [
+              74,
+              75,
+              76,
+              77
+            ],
+            [
+              78,
+              79,
+              80,
+              81
+            ],
+            [
+              82,
+              83,
+              84,
+              85
+            ],
+            [
+              86,
+              87,
+              88,
+              89
+            ],
+            [
+              90,
+              91,
+              92,
+              93
+            ]
+          ],
+          "generation": "amended"
+        }
+      },
+      "prepareLog": [
+        {
+          "seq": 1,
+          "reason": "opening",
+          "width": 660,
+          "line": 0,
+          "lockedBar": 1,
+          "generation": "initial",
+          "wall": 391.30000000447035
+        },
+        {
+          "seq": 2,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "initial",
+          "wall": 487
+        },
+        {
+          "seq": 3,
+          "reason": "width",
+          "width": 340,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "initial",
+          "wall": 568
+        },
+        {
+          "seq": 4,
+          "reason": "jump",
+          "width": 340,
+          "line": 34,
+          "lockedBar": 70,
+          "generation": "initial",
+          "wall": 631
+        },
+        {
+          "seq": 5,
+          "reason": "jump",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 70,
+          "generation": "initial",
+          "wall": 809.4000000059605
+        },
+        {
+          "seq": 6,
+          "reason": "amendment",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 869.9000000059605
+        },
+        {
+          "seq": 7,
+          "reason": "width",
+          "width": 340,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 925.8000000044703
+        },
+        {
+          "seq": 8,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 967.4000000059605
+        },
+        {
+          "seq": 9,
+          "reason": "jump",
+          "width": 660,
+          "line": 1,
+          "lockedBar": 4,
+          "generation": "amended",
+          "wall": 1038.3000000044703
+        },
+        {
+          "seq": 10,
+          "reason": "jump",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1111.7000000029802
+        },
+        {
+          "seq": 11,
+          "reason": "jump",
+          "width": 340,
+          "line": 35,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1175.1000000014901
+        },
+        {
+          "seq": 12,
+          "reason": "jump",
+          "width": 340,
+          "line": 2,
+          "lockedBar": 4,
+          "generation": "amended",
+          "wall": 1219.8000000044703
+        },
+        {
+          "seq": 13,
+          "reason": "jump",
+          "width": 340,
+          "line": 35,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1268.4000000059605
+        },
+        {
+          "seq": 14,
+          "reason": "jump",
+          "width": 660,
+          "line": 17,
+          "lockedBar": 69,
+          "generation": "amended",
+          "wall": 1306
+        },
+        {
+          "seq": 15,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1364
+        },
+        {
+          "seq": 16,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "amended",
+          "wall": 1421.5
+        },
+        {
+          "seq": 17,
+          "reason": "paging",
+          "width": 660,
+          "line": 2,
+          "lockedBar": 7,
+          "generation": "amended",
+          "wall": 1467.8000000044703
+        },
+        {
+          "seq": 18,
+          "reason": "paging",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 11,
+          "generation": "amended",
+          "wall": 1502.4000000059605
+        },
+        {
+          "seq": 19,
+          "reason": "jump",
+          "width": 660,
+          "line": 3,
+          "lockedBar": 13,
+          "generation": "amended",
+          "wall": 1534.1000000014901
+        },
+        {
+          "seq": 20,
+          "reason": "jump",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1574.4000000059605
+        },
+        {
+          "seq": 21,
+          "reason": "paging",
+          "width": 660,
+          "line": 19,
+          "lockedBar": 74,
+          "generation": "amended",
+          "wall": 1617.5
+        },
+        {
+          "seq": 22,
+          "reason": "paging",
+          "width": 660,
+          "line": 18,
+          "lockedBar": 70,
+          "generation": "amended",
+          "wall": 1650.9000000059605
+        },
+        {
+          "seq": 23,
+          "reason": "jump",
+          "width": 660,
+          "line": 0,
+          "lockedBar": 1,
+          "generation": "amended",
+          "wall": 1766.9000000059605
+        },
+        {
+          "seq": 24,
+          "reason": "jump",
+          "width": 660,
+          "line": 24,
+          "lockedBar": 96,
+          "generation": "amended",
+          "wall": 1925.5
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "首份谱源与初版口令送达后 250ms 内出现可读首帧",
+      "pass": true,
+      "detail": {
+        "delivered": 320.3999999985099,
+        "firstFrameWall": 345,
+        "readyAt": 325
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排跳转固定 13：150ms 内出画",
+      "pass": true,
+      "detail": {
+        "latency": 75.10000000149012
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排实际可排内容宽度=660",
+      "pass": true,
+      "detail": 660
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "固定 13 后其所在行位于阅谱区上沿（≤4px）且同行小节一同显示",
+      "pass": true,
+      "detail": {
+        "line": 3,
+        "bars": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排驻留谱卡 ≤36",
+      "pass": true,
+      "detail": 24
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "开场画面全部为旧口令代际且文本与开场口令单一致",
+      "pass": true,
+      "detail": [
+        {
+          "bar": 13,
+          "gen": "initial"
+        },
+        {
+          "bar": 14,
+          "gen": "initial"
+        },
+        {
+          "bar": 15,
+          "gen": "initial"
+        },
+        {
+          "bar": 16,
+          "gen": "initial"
+        },
+        {
+          "bar": 17,
+          "gen": "initial"
+        },
+        {
+          "bar": 18,
+          "gen": "initial"
+        },
+        {
+          "bar": 19,
+          "gen": "initial"
+        },
+        {
+          "bar": 20,
+          "gen": "initial"
+        },
+        {
+          "bar": 21,
+          "gen": "initial"
+        },
+        {
+          "bar": 22,
+          "gen": "initial"
+        },
+        {
+          "bar": 23,
+          "gen": "initial"
+        },
+        {
+          "bar": 24,
+          "gen": "initial"
+        },
+        {
+          "bar": 25,
+          "gen": "initial"
+        },
+        {
+          "bar": 26,
+          "gen": "initial"
+        },
+        {
+          "bar": 27,
+          "gen": "initial"
+        },
+        {
+          "bar": 28,
+          "gen": "initial"
+        },
+        {
+          "bar": 29,
+          "gen": "initial"
+        },
+        {
+          "bar": 30,
+          "gen": "initial"
+        },
+        {
+          "bar": 31,
+          "gen": "initial"
+        },
+        {
+          "bar": 32,
+          "gen": "initial"
+        },
+        {
+          "bar": 33,
+          "gen": "initial"
+        },
+        {
+          "bar": 34,
+          "gen": "initial"
+        },
+        {
+          "bar": 35,
+          "gen": "initial"
+        },
+        {
+          "bar": 36,
+          "gen": "initial"
+        }
+      ]
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "开场口令在宽排卡片内不换行不裁切（16px、两侧 12px）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "块宽公式 max(谱卡原宽, 16px口令实测宽+24) 与应用一致（initial）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排贪心换行与 Node 独立模型逐行一致",
+      "pass": true,
+      "detail": {
+        "app": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            17,
+            18,
+            19,
+            20
+          ],
+          [
+            21,
+            22,
+            23,
+            24
+          ],
+          [
+            25,
+            26,
+            27,
+            28
+          ],
+          [
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            33,
+            34,
+            35,
+            36
+          ],
+          [
+            37,
+            38,
+            39,
+            40
+          ],
+          [
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            49,
+            50,
+            51,
+            52
+          ],
+          [
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            57,
+            58,
+            59,
+            60
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            65,
+            66,
+            67,
+            68
+          ],
+          [
+            69,
+            70,
+            71,
+            72
+          ],
+          [
+            73,
+            74,
+            75,
+            76
+          ],
+          [
+            77,
+            78,
+            79,
+            80
+          ],
+          [
+            81,
+            82,
+            83,
+            84
+          ],
+          [
+            85,
+            86,
+            87,
+            88
+          ],
+          [
+            89,
+            90,
+            91,
+            92
+          ],
+          [
+            93,
+            94,
+            95,
+            96
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            17,
+            18,
+            19,
+            20
+          ],
+          [
+            21,
+            22,
+            23,
+            24
+          ],
+          [
+            25,
+            26,
+            27,
+            28
+          ],
+          [
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            33,
+            34,
+            35,
+            36
+          ],
+          [
+            37,
+            38,
+            39,
+            40
+          ],
+          [
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            49,
+            50,
+            51,
+            52
+          ],
+          [
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            57,
+            58,
+            59,
+            60
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            65,
+            66,
+            67,
+            68
+          ],
+          [
+            69,
+            70,
+            71,
+            72
+          ],
+          [
+            73,
+            74,
+            75,
+            76
+          ],
+          [
+            77,
+            78,
+            79,
+            80
+          ],
+          [
+            81,
+            82,
+            83,
+            84
+          ],
+          [
+            85,
+            86,
+            87,
+            88
+          ],
+          [
+            89,
+            90,
+            91,
+            92
+          ],
+          [
+            93,
+            94,
+            95,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排每行块宽累加 ≤660 且非末行再放一块即超限",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排每行至多 6 块（660/110）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "切窄后 150ms 内出画且固定小节仍是 13（不回找）",
+      "pass": true,
+      "detail": {
+        "latency": 45.79999999701977
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排实际可排内容宽度=340",
+      "pass": true,
+      "detail": 340
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排固定行仍贴阅谱区上沿（≤4px）且含 13",
+      "pass": true,
+      "detail": {
+        "line": 6,
+        "bars": [
+          13,
+          14
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排贪心换行与 Node 独立模型逐行一致",
+      "pass": true,
+      "detail": {
+        "app": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            61,
+            62
+          ],
+          [
+            63,
+            64
+          ],
+          [
+            65,
+            66
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            69,
+            70
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            75,
+            76
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            79,
+            80
+          ],
+          [
+            81,
+            82
+          ],
+          [
+            83,
+            84
+          ],
+          [
+            85,
+            86
+          ],
+          [
+            87,
+            88
+          ],
+          [
+            89,
+            90
+          ],
+          [
+            91,
+            92
+          ],
+          [
+            93,
+            94
+          ],
+          [
+            95,
+            96
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            61,
+            62
+          ],
+          [
+            63,
+            64
+          ],
+          [
+            65,
+            66
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            69,
+            70
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            75,
+            76
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            79,
+            80
+          ],
+          [
+            81,
+            82
+          ],
+          [
+            83,
+            84
+          ],
+          [
+            85,
+            86
+          ],
+          [
+            87,
+            88
+          ],
+          [
+            89,
+            90
+          ],
+          [
+            91,
+            92
+          ],
+          [
+            93,
+            94
+          ],
+          [
+            95,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排每行块宽累加 ≤340",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排驻留谱卡 ≤36",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "窄排跳转固定 70：150ms 内出画",
+      "pass": true,
+      "detail": {
+        "latency": 35.5
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "固定 70 后所在行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "line": 34,
+        "bars": [
+          69,
+          70
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正生效首帧在 150ms 内且固定小节仍是 70（未拉回 13）",
+      "pass": true,
+      "detail": {
+        "latency": 56.69999999552965
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "恢复宽排 150ms 内出画且固定小节仍为 70",
+      "pass": true,
+      "detail": {
+        "latency": 49.100000001490116
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "宽排固定行贴上沿（≤4px）且含 70",
+      "pass": true,
+      "detail": {
+        "line": 18,
+        "bars": [
+          70,
+          71,
+          72,
+          73
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正到达前后均有实际显示帧记录，且后帧固定小节未被拉回",
+      "pass": true,
+      "detail": {
+        "before": {
+          "width": 340,
+          "lockedBar": 70,
+          "lines": [
+            [
+              69,
+              70
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              73,
+              74
+            ],
+            [
+              75,
+              76
+            ],
+            [
+              77,
+              78
+            ],
+            [
+              79,
+              80
+            ]
+          ],
+          "generation": "initial"
+        },
+        "after": {
+          "width": 340,
+          "lockedBar": 70,
+          "lines": [
+            [
+              70,
+              71
+            ],
+            [
+              72,
+              73
+            ],
+            [
+              74,
+              75
+            ],
+            [
+              76,
+              77
+            ],
+            [
+              78,
+              79
+            ],
+            [
+              80,
+              81
+            ]
+          ],
+          "generation": "amended"
+        }
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "块宽公式 max(谱卡原宽, 16px口令实测宽+24) 与应用一致（amended）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正后窄排同样 150ms 内可读、固定 70 不丢失、驻留 ≤36",
+      "pass": true,
+      "detail": {
+        "lockedBar": 70,
+        "cardCount": 12
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正后宽排新行与独立模型一致（长口令改变换行）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正后窄排新行与独立模型一致",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "第 4 小节（660px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 660,
+        "card": {
+          "bar": 4,
+          "width": 280,
+          "locked": true,
+          "generation": "amended",
+          "cue": "听大提琴首音后再带上整个弦乐声部",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 280,
+          "cueClientW": 280,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "第 69 小节（660px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 660,
+        "card": {
+          "bar": 69,
+          "width": 264,
+          "locked": true,
+          "generation": "amended",
+          "cue": "换弓前请先听首席给出起拍并齐奏",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 264,
+          "cueClientW": 264,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "第 4 小节（340px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 340,
+        "card": {
+          "bar": 4,
+          "width": 280,
+          "locked": true,
+          "generation": "amended",
+          "cue": "听大提琴首音后再带上整个弦乐声部",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 280,
+          "cueClientW": 280,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "第 69 小节（340px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 340,
+        "card": {
+          "bar": 69,
+          "width": 264,
+          "locked": true,
+          "generation": "amended",
+          "cue": "换弓前请先听首席给出起拍并齐奏",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 264,
+          "cueClientW": 264,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "未更正谱卡仍可读且标旧口令",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "回查 13：150ms 内固定且仍处更正代际",
+      "pass": true,
+      "detail": 46.70000000298023
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "13 处前翻读到相邻真实谱行（模型上一行）且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 42.399999998509884
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "13 处后翻回到含 13 的原真实谱行且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 38.20000000298023
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "点击 13 重新固定：150ms 内固定且行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "latency": 30
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "回查 70：150ms 内固定",
+      "pass": true,
+      "detail": 56.5
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "70 处后翻读到相邻真实谱行（模型下一行）且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 35.900000005960464
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "70 处前翻回到含 70 的原真实谱行且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 36.600000001490116
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "点击 70 重新固定：150ms 内固定且行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "latency": 19.100000001490116
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "首行处前翻停在边界（按钮禁用、内容不移动）",
+      "pass": true,
+      "detail": {
+        "topLine": 0
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "末行处后翻停在边界（按钮禁用、停在最后真实谱行）",
+      "pass": true,
+      "detail": {
+        "topLine": 24
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "全程同时驻留谱卡 ≤36（含所有帧）",
+      "pass": true,
+      "detail": 24
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "每会话口令宽度请求 98 ≤ 110",
+      "pass": true,
+      "detail": {
+        "requests": 98,
+        "textMeasurements": 98
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "更正版只重新测量被更正小节：总测量 96+2=98 次而非 192 次",
+      "pass": true,
+      "detail": {
+        "requests": 98,
+        "textMeasurements": 98
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "完整 96 小节均可走到且音符与 A 谱逐音一致、口令/代际正确",
+      "pass": true,
+      "detail": {
+        "missing": [],
+        "bad": []
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "开场做过 1 次排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "跳到远处产生 jump 排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "收到更正产生 amendment 排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-at-narrow-jump",
+      "name": "无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "首份谱源与初版口令送达后 250ms 内出现可读首帧",
+      "pass": true,
+      "detail": {
+        "delivered": 320.20000000298023,
+        "firstFrameWall": 391.80000000447035,
+        "readyAt": 360.70000000298023
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排跳转固定 13：150ms 内出画",
+      "pass": true,
+      "detail": {
+        "latency": 63.70000000298023
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排实际可排内容宽度=660",
+      "pass": true,
+      "detail": 660
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "固定 13 后其所在行位于阅谱区上沿（≤4px）且同行小节一同显示",
+      "pass": true,
+      "detail": {
+        "line": 3,
+        "bars": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排驻留谱卡 ≤36",
+      "pass": true,
+      "detail": 24
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "开场画面全部为旧口令代际且文本与开场口令单一致",
+      "pass": true,
+      "detail": [
+        {
+          "bar": 13,
+          "gen": "initial"
+        },
+        {
+          "bar": 14,
+          "gen": "initial"
+        },
+        {
+          "bar": 15,
+          "gen": "initial"
+        },
+        {
+          "bar": 16,
+          "gen": "initial"
+        },
+        {
+          "bar": 17,
+          "gen": "initial"
+        },
+        {
+          "bar": 18,
+          "gen": "initial"
+        },
+        {
+          "bar": 19,
+          "gen": "initial"
+        },
+        {
+          "bar": 20,
+          "gen": "initial"
+        },
+        {
+          "bar": 21,
+          "gen": "initial"
+        },
+        {
+          "bar": 22,
+          "gen": "initial"
+        },
+        {
+          "bar": 23,
+          "gen": "initial"
+        },
+        {
+          "bar": 24,
+          "gen": "initial"
+        },
+        {
+          "bar": 25,
+          "gen": "initial"
+        },
+        {
+          "bar": 26,
+          "gen": "initial"
+        },
+        {
+          "bar": 27,
+          "gen": "initial"
+        },
+        {
+          "bar": 28,
+          "gen": "initial"
+        },
+        {
+          "bar": 29,
+          "gen": "initial"
+        },
+        {
+          "bar": 30,
+          "gen": "initial"
+        },
+        {
+          "bar": 31,
+          "gen": "initial"
+        },
+        {
+          "bar": 32,
+          "gen": "initial"
+        },
+        {
+          "bar": 33,
+          "gen": "initial"
+        },
+        {
+          "bar": 34,
+          "gen": "initial"
+        },
+        {
+          "bar": 35,
+          "gen": "initial"
+        },
+        {
+          "bar": 36,
+          "gen": "initial"
+        }
+      ]
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "开场口令在宽排卡片内不换行不裁切（16px、两侧 12px）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "块宽公式 max(谱卡原宽, 16px口令实测宽+24) 与应用一致（initial）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排贪心换行与 Node 独立模型逐行一致",
+      "pass": true,
+      "detail": {
+        "app": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            17,
+            18,
+            19,
+            20
+          ],
+          [
+            21,
+            22,
+            23,
+            24
+          ],
+          [
+            25,
+            26,
+            27,
+            28
+          ],
+          [
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            33,
+            34,
+            35,
+            36
+          ],
+          [
+            37,
+            38,
+            39,
+            40
+          ],
+          [
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            49,
+            50,
+            51,
+            52
+          ],
+          [
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            57,
+            58,
+            59,
+            60
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            65,
+            66,
+            67,
+            68
+          ],
+          [
+            69,
+            70,
+            71,
+            72
+          ],
+          [
+            73,
+            74,
+            75,
+            76
+          ],
+          [
+            77,
+            78,
+            79,
+            80
+          ],
+          [
+            81,
+            82,
+            83,
+            84
+          ],
+          [
+            85,
+            86,
+            87,
+            88
+          ],
+          [
+            89,
+            90,
+            91,
+            92
+          ],
+          [
+            93,
+            94,
+            95,
+            96
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            17,
+            18,
+            19,
+            20
+          ],
+          [
+            21,
+            22,
+            23,
+            24
+          ],
+          [
+            25,
+            26,
+            27,
+            28
+          ],
+          [
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            33,
+            34,
+            35,
+            36
+          ],
+          [
+            37,
+            38,
+            39,
+            40
+          ],
+          [
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            49,
+            50,
+            51,
+            52
+          ],
+          [
+            53,
+            54,
+            55,
+            56
+          ],
+          [
+            57,
+            58,
+            59,
+            60
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            65,
+            66,
+            67,
+            68
+          ],
+          [
+            69,
+            70,
+            71,
+            72
+          ],
+          [
+            73,
+            74,
+            75,
+            76
+          ],
+          [
+            77,
+            78,
+            79,
+            80
+          ],
+          [
+            81,
+            82,
+            83,
+            84
+          ],
+          [
+            85,
+            86,
+            87,
+            88
+          ],
+          [
+            89,
+            90,
+            91,
+            92
+          ],
+          [
+            93,
+            94,
+            95,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排每行块宽累加 ≤660 且非末行再放一块即超限",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排每行至多 6 块（660/110）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "切窄后 150ms 内出画且固定小节仍是 13（不回找）",
+      "pass": true,
+      "detail": {
+        "latency": 40.30000000447035
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排实际可排内容宽度=340",
+      "pass": true,
+      "detail": 340
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排固定行仍贴阅谱区上沿（≤4px）且含 13",
+      "pass": true,
+      "detail": {
+        "line": 6,
+        "bars": [
+          13,
+          14
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排贪心换行与 Node 独立模型逐行一致",
+      "pass": true,
+      "detail": {
+        "app": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            61,
+            62
+          ],
+          [
+            63,
+            64
+          ],
+          [
+            65,
+            66
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            69,
+            70
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            75,
+            76
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            79,
+            80
+          ],
+          [
+            81,
+            82
+          ],
+          [
+            83,
+            84
+          ],
+          [
+            85,
+            86
+          ],
+          [
+            87,
+            88
+          ],
+          [
+            89,
+            90
+          ],
+          [
+            91,
+            92
+          ],
+          [
+            93,
+            94
+          ],
+          [
+            95,
+            96
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            61,
+            62
+          ],
+          [
+            63,
+            64
+          ],
+          [
+            65,
+            66
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            69,
+            70
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            75,
+            76
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            79,
+            80
+          ],
+          [
+            81,
+            82
+          ],
+          [
+            83,
+            84
+          ],
+          [
+            85,
+            86
+          ],
+          [
+            87,
+            88
+          ],
+          [
+            89,
+            90
+          ],
+          [
+            91,
+            92
+          ],
+          [
+            93,
+            94
+          ],
+          [
+            95,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排每行块宽累加 ≤340",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排驻留谱卡 ≤36",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "窄排跳转固定 70：150ms 内出画",
+      "pass": true,
+      "detail": {
+        "latency": 32.099999994039536
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "固定 70 后所在行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "line": 34,
+        "bars": [
+          69,
+          70
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正单未送达时旧口令版本继续可读并明确标旧",
+      "pass": true,
+      "detail": {
+        "gen": "initial"
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "恢复宽排 150ms 内出画且固定小节仍为 70",
+      "pass": true,
+      "detail": {
+        "latency": 45.30000000447035
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排固定行贴上沿（≤4px）且含 70",
+      "pass": true,
+      "detail": {
+        "line": 17,
+        "bars": [
+          69,
+          70,
+          71,
+          72
+        ],
+        "top": 0
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "宽排读到 70 后送达：更正 150ms 内生效且固定小节仍是 70",
+      "pass": true,
+      "detail": {
+        "latency": 53.70000000298023,
+        "gen": "amended",
+        "lockedBar": 70
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正到达前后均有实际显示帧记录，且后帧固定小节未被拉回",
+      "pass": true,
+      "detail": {
+        "before": {
+          "width": 660,
+          "lockedBar": 70,
+          "lines": [
+            [
+              69,
+              70,
+              71,
+              72
+            ],
+            [
+              73,
+              74,
+              75,
+              76
+            ],
+            [
+              77,
+              78,
+              79,
+              80
+            ],
+            [
+              81,
+              82,
+              83,
+              84
+            ],
+            [
+              85,
+              86,
+              87,
+              88
+            ],
+            [
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "generation": "initial"
+        },
+        "after": {
+          "width": 660,
+          "lockedBar": 70,
+          "lines": [
+            [
+              70,
+              71,
+              72,
+              73
+            ],
+            [
+              74,
+              75,
+              76,
+              77
+            ],
+            [
+              78,
+              79,
+              80,
+              81
+            ],
+            [
+              82,
+              83,
+              84,
+              85
+            ],
+            [
+              86,
+              87,
+              88,
+              89
+            ],
+            [
+              90,
+              91,
+              92,
+              93
+            ]
+          ],
+          "generation": "amended"
+        }
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "块宽公式 max(谱卡原宽, 16px口令实测宽+24) 与应用一致（amended）",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正后窄排同样 150ms 内可读、固定 70 不丢失、驻留 ≤36",
+      "pass": true,
+      "detail": {
+        "lockedBar": 70,
+        "cardCount": 12
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正后宽排新行与独立模型一致（长口令改变换行）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正后窄排新行与独立模型一致",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "第 4 小节（660px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 660,
+        "card": {
+          "bar": 4,
+          "width": 280,
+          "locked": true,
+          "generation": "amended",
+          "cue": "听大提琴首音后再带上整个弦乐声部",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 280,
+          "cueClientW": 280,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "第 69 小节（660px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 660,
+        "card": {
+          "bar": 69,
+          "width": 264,
+          "locked": true,
+          "generation": "amended",
+          "cue": "换弓前请先听首席给出起拍并齐奏",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 264,
+          "cueClientW": 264,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "第 4 小节（340px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 340,
+        "card": {
+          "bar": 4,
+          "width": 280,
+          "locked": true,
+          "generation": "amended",
+          "cue": "听大提琴首音后再带上整个弦乐声部",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 280,
+          "cueClientW": 280,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1,
+            4,
+            7,
+            10,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "第 69 小节（340px 档）显示新口令、标新且完整一行不裁切",
+      "pass": true,
+      "detail": {
+        "w": 340,
+        "card": {
+          "bar": 69,
+          "width": 264,
+          "locked": true,
+          "generation": "amended",
+          "cue": "换弓前请先听首席给出起拍并齐奏",
+          "fontSize": 16,
+          "fontFamily": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"WenQuanYi Zen Hei\", sans-serif",
+          "whiteSpace": "nowrap",
+          "cueScrollW": 264,
+          "cueClientW": 264,
+          "cueScrollH": 20,
+          "cueClientH": 20,
+          "cuePadL": 12,
+          "cuePadR": 12,
+          "pitches": [
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0,
+            3,
+            6,
+            9,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "未更正谱卡仍可读且标旧口令",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "回查 13：150ms 内固定且仍处更正代际",
+      "pass": true,
+      "detail": 44.5
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "13 处前翻读到相邻真实谱行（模型上一行）且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 33.100000001490116
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "13 处后翻回到含 13 的原真实谱行且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 28.5
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "点击 13 重新固定：150ms 内固定且行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "latency": 24.100000001490116
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "回查 70：150ms 内固定",
+      "pass": true,
+      "detail": 41.900000005960464
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "70 处后翻读到相邻真实谱行（模型下一行）且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 30.399999998509884
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "70 处前翻回到含 70 的原真实谱行且贴上沿",
+      "pass": true,
+      "detail": {
+        "latency": 32.80000000447035
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "点击 70 重新固定：150ms 内固定且行贴上沿（≤4px）",
+      "pass": true,
+      "detail": {
+        "latency": 13.799999997019768
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "首行处前翻停在边界（按钮禁用、内容不移动）",
+      "pass": true,
+      "detail": {
+        "topLine": 0
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "末行处后翻停在边界（按钮禁用、停在最后真实谱行）",
+      "pass": true,
+      "detail": {
+        "topLine": 24
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "全程同时驻留谱卡 ≤36（含所有帧）",
+      "pass": true,
+      "detail": 24
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "每会话口令宽度请求 98 ≤ 110",
+      "pass": true,
+      "detail": {
+        "requests": 98,
+        "textMeasurements": 98
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "更正版只重新测量被更正小节：总测量 96+2=98 次而非 192 次",
+      "pass": true,
+      "detail": {
+        "requests": 98,
+        "textMeasurements": 98
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "完整 96 小节均可走到且音符与 A 谱逐音一致、口令/代际正确",
+      "pass": true,
+      "detail": {
+        "missing": [],
+        "bad": []
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "开场做过 1 次排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "跳到远处产生 jump 排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "收到更正产生 amendment 排版准备",
+      "pass": true,
+      "detail": {
+        "opening": 1,
+        "jump": 16,
+        "width": 2,
+        "amendment": 1,
+        "paging": 4
+      }
+    },
+    {
+      "scenario": "reader-after-wide-read",
+      "name": "无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    }
+  ]
+}

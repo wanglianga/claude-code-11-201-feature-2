@@ -1,5 +1,12 @@
 # 乐团排练谱台（Rehearsal Score Workbench）
 
+本应用包含两个相互独立的静态入口（同一份 Vite 构建）：
+
+| 入口 | 地址 | 内容 |
+| --- | --- | --- |
+| 排练时钟谱台（0-1 交付，保留） | `/index.html` | 基于浏览器单调时钟的跟拍/暂停/改速/核对单谱台 |
+| **带排练口令的连续阅谱入口（本题新增）** | `/reader.html` | A 谱完整 96 小节整块连续阅谱、行固定、宽窄切换、口令更正单 |
+
 在随题的 **React 19 + TypeScript + Vite 6** 谱台（`fixture` 的 0-1 交付）上完成的排练入口。
 核心不是“每触发一次定时器就推进一拍”的旧台，而是一个**以浏览器单调时钟（`performance.now()`）
 为唯一真相源的排练时钟**：暂停冻结拍内位置、改速保留当前拍已走过的比例、主线程被投影电脑
@@ -33,7 +40,9 @@ npm run build
 npm run preview
 ```
 
-浏览器打开 `http://127.0.0.1:4173/`（或 dev 的 `http://127.0.0.1:5173/`）即可使用：
+浏览器打开 `http://127.0.0.1:4173/`（或 dev 的 `http://127.0.0.1:5173/`）即可使用
+排练时钟谱台；打开 `http://127.0.0.1:4173/reader.html` 即本题新增的带排练口令连续阅谱
+入口（详见第 2 节）。两个入口均为纯前端静态页，无测试账号。
 
 1. “起始/定位小节”选 `16`（默认），点 **定位** 可先把画面放到第 16 小节第一拍（待开始）；
 2. 点 **开始** 从第 16 小节第 1 拍以 **240 ms/拍** 起拍；
@@ -65,7 +74,86 @@ docker compose down
 
 ---
 
-## 2. 时序与记录语义（实现要点）
+## 2. 连续阅谱入口（reader.html）：带排练口令的整块阅谱
+
+浏览器打开 `http://127.0.0.1:4173/reader.html`（dev：`http://127.0.0.1:5173/reader.html`）。
+纯前端静态页，**无后端、无登录、无测试账号**；数据全部来自 `public/scores/`：
+`A-frozen.json`（96 小节）、`rehearsal-cues.json`（开场 96 条口令）、
+`rehearsal-cue-amendment.json`（助理的一份更正单，列明第 4、69 小节的新口令）。
+
+### 2.1 排版规则（与题面逐条对应，代码见 `src/reader/layout.ts`）
+
+- A 谱完整 **96 小节**，每小节是一个不可拆的整块谱卡，从第 1 小节起按顺序贪心放置：
+  当前行还放得下就放，只有加入下一整块会超出阅谱区宽度时才换行。
+- 块宽 = `max(谱卡原宽, 口令不换行完整可读所需宽度)`。谱卡原宽沿用附件四类：
+  表情标记 0–3 对应 **110 / 126 / 142 / 158 CSS 像素**；口令用 **16 CSS 像素系统
+  无衬线字形**（与 DOM 同一字体栈的离屏 canvas `measureText` 实测），两侧各留
+  **12 CSS 像素**，即 `max(原宽, measureText(口令) + 24)`。
+- 两档阅谱宽度 **660 / 340 CSS 像素**，都指实际可排内容宽度（`#reader-clip` 无内边距、
+  边框用不占宽的 outline）。同一条口令的块宽与宽度档位无关，两档下只有换行不同；
+  题面口令在两档下都能完整放进一行（验收逐卡核对 `scrollWidth ≤ clientWidth`、不换行）。
+- 谱卡保留原来的音符（几何 `left=7+8×index`、`top=44−3×pitch`）并附带口令，
+  每张卡标注 `旧口令 / 新口令` 代际。
+
+### 2.2 操作语义
+
+- **点击任一小节**：把它所在的整条谱行固定到阅谱区上沿（实测偏移 0px，题面容差 ≤4px），
+  同一行的其他小节一同显示。
+- **上一行 / 下一行**：按整行前后翻，直接读到相邻的真实谱行；到首行/末行停在边界
+  （按钮禁用，内容不移动）。
+- **小节号跳转**：下拉选 1–96 任意小节后“跳转并固定”，跳到远处并固定新小节。
+- **宽窄切换**：660 ↔ 340，切换后固定小节不变（例如宽排固定 13，切窄后仍固定 13，
+  只是换成窄排的换行），不会把先前选中的小节拉回。
+- **接收口令更正单**：点击后 fetch 更正单；未送达时已排出的旧口令版本继续可读，
+  页面明确标注“当前使用旧口令”。更正到达后的**第一幅画面**就使用新口令对应的新行，
+  且保持当时固定的小节（在窄排跳 70 的同时送达、或恢复宽排读到 70 后送达，固定的都是 70）。
+  更正单只改列明的两条口令，其余 94 张谱卡照常显示旧口令。
+
+### 2.3 性能预算与实现方式
+
+- **驻留量**：阅谱区只渲染 6 条谱行的窗口（宽排每行至多 6 块），任意时刻同时驻留的
+  谱卡 ≤ 6×6 = **36 张**；窗口外的谱卡不进 DOM（没有隐藏的测量卡——测量走离屏 canvas）。
+- **测量次数**：开场 96 次逐小节口令宽度请求 + 更正时 2 次（只重新测量被更正小节）
+  = **98 次 ≤ 110 次/会话**；相同口令文本走缓存，不重复请求浏览器排印。
+- **出画时限**：跳转/翻行在事件处理中同步算好目标行并单次提交；换宽/更正在
+  `useLayoutEffect` 内同步完成测量与换行。4× CPU 降速实测所有操作出画延迟
+  **10–58ms（< 150ms）**；首份谱源与初版口令都送达后约 **50ms 出现可读首帧（< 250ms）**。
+- 页面在 `window.__reader` 暴露只读验收钩子：`prepareLog()`（每次排版准备的原因、
+  宽度、行号、固定小节、时刻）、`frameLog()`（每幅实际显示帧的行序列、代际、固定位置）、
+  `snapshot()`、`getLayouts()`（缓存的换行与块宽），测量计数显示在 `#measure-info`。
+
+### 2.4 自动化验证（本题验收方式）
+
+`scripts/verify-reader.mjs` 是阅谱入口的 Playwright 验收（800×680 + CDP 4× CPU 降速），
+用路由拦截在两个**独立空白会话**里精确控制更正单送达时点：
+
+```bash
+npm run build
+npm run verify:reader     # 默认 http://127.0.0.1:4173/reader.html，不可达时自动拉起 preview
+```
+
+两个会话执行同一套操作：宽排固定 13 → 切窄（仍固定 13）→ 窄排跳并固定 70 →
+（会话 A 此时送达更正单 / 会话 B 先挂起请求）→ 恢复宽排（会话 B 读到 70 后才放行更正）
+→ 更正生效后分别回查 13、70，各向前/向后翻一行再重新固定 → 首尾边界 → 逐行走完 96 小节。
+共 **101 项断言**，另在 Node 侧用同一套贪心规则和独立 canvas 测量复核浏览器的每一条换行
+与每一个块宽。报告写入 `verification/reader-report.json`，截图在
+`verification/artifacts/reader-*.png`。
+
+最近一次实测（本容器，连续多轮）**101/101 通过**，代表性结果：
+
+| 指标 | 实测 | 判据 |
+| --- | --- | --- |
+| 首屏（两份资源送达 → 可读首帧） | 约 44–52 ms | ≤ 250 ms |
+| 跳转/换宽/更正/翻行出画延迟 | 10–58 ms（最大 58ms） | ≤ 150 ms |
+| 固定行距阅谱区上沿 | 0 px | ≤ 4 CSS 像素 |
+| 同时驻留谱卡（峰值） | 宽排 24 / 窄排 12 | ≤ 36 |
+| 每会话口令宽度请求 | 98（96 开场 + 2 更正） | ≤ 110 |
+| 排版准备（两会话一致） | opening 1、width 2、amendment 1、jump 15、paging 4 | 报告三类时点 |
+| 更正前后帧 | A：窄排 70 行由 `[69,70]…` 变 `[70,71]…`；B：宽排由 `[69,70,71,72]…` 变 `[70,71,72,73]…`，固定小节始终 70 | 首帧即新行且不拉回 |
+
+---
+
+## 3. 时序与记录语义（实现要点）
 
 代码位于 `src/engine.ts`（框架无关的 `RehearsalEngine` 单例）与 `src/App.tsx`。
 
@@ -108,7 +196,7 @@ docker compose down
 
 ---
 
-## 3. 自动化验证（本题验收方式）
+## 4. 自动化验证（排练时钟谱台，本题验收方式）
 
 `scripts/verify.mjs` 是零业务依赖的 Playwright 验收脚本（优先用项目内 `playwright`，
 找不到时回退到任务镜像预装的 `/opt/node-22/lib/node_modules/playwright` 与
@@ -178,34 +266,47 @@ npm run build && npm run verify
 
 ---
 
-## 4. 目录结构
+## 5. 目录结构
 
 ```
 .
 ├── Dockerfile              # 一键镜像（node 构建 + nginx 静态托管）
 ├── docker-compose.yml      # docker compose up --build → :8080
 ├── docker/nginx.conf       # 静态站点配置（相对 base / gzip / 缓存 / 回退）
-├── index.html
+├── index.html               # 排练时钟谱台入口
+├── reader.html              # 带排练口令的连续阅谱入口（本题新增）
 ├── package.json / package-lock.json
-├── tsconfig.json / vite.config.ts
-├── public/scores/A-frozen.json, B-frozen.json   # 题目谱源（原样复制）
+├── tsconfig.json / vite.config.ts   # 双入口 rollup input（main + reader）
+├── public/scores/A-frozen.json, B-frozen.json
+├── public/scores/rehearsal-cues.json            # 开场 96 条排练口令
+├── public/scores/rehearsal-cue-amendment.json   # 助理更正单（第 4、69 小节）
 ├── src/
-│   ├── main.tsx            # 挂载 + 安装 window.__rehearsal
+│   ├── main.tsx            # 时钟谱台挂载 + 安装 window.__rehearsal
 │   ├── App.tsx             # 控制台、谱组、拍点、核对单、逐帧记录
 │   ├── engine.ts           # 排练时钟/线段时序/记录/调度链/阻塞注入钩子
-│   ├── style.css           # 谱面几何与全部 UI 样式
+│   ├── style.css           # 时钟谱台样式
+│   ├── reader/
+│   │   ├── main.tsx        # 阅谱入口挂载 + 安装 window.__reader
+│   │   ├── ReaderApp.tsx   # 整块谱卡、贪心换行窗口、固定/翻行/跳转/更正
+│   │   ├── layout.ts       # 16px 口令实测宽度、块宽公式、贪心换行
+│   │   ├── store.ts        # 谱源/口令/更正状态、排版准备与显示帧日志
+│   │   └── reader.css      # 阅谱区几何（660/340、104px 行高、outline 不占宽）
 │   └── vite-env.d.ts
-├── scripts/verify.mjs      # 76 项断言的 Playwright 全时序验收
-├── dist/                   # 已构建发布版（npm run build 可重建）
-└── verification/           # report.json、report-canonical.json、日志、截图
+├── scripts/verify.mjs      # 时钟谱台 76 项断言的 Playwright 全时序验收
+├── scripts/verify-reader.mjs  # 阅谱入口 101 项断言、双会话两时点更正验收
+├── dist/                   # 已构建发布版（npm run build 可重建，含 reader.html）
+└── verification/           # report.json、reader-report.json、日志、截图
 ```
 
-## 5. 交班重建清单
+## 6. 交班重建清单
 
 1. 拿到本包后在根目录执行 `npm ci`（Node ≥ 20；本任务镜像为 Node 22.14）。
-2. `npm run build` 重建 `dist/`；可用 `npm run preview` 本地核验，或
-   `docker compose up --build -d` 一键发布到 `http://localhost:8080`，
+2. `npm run build` 重建 `dist/`（同时产出 `index.html` 与 `reader.html` 两个入口）；
+   可用 `npm run preview` 本地核验，或 `docker compose up --build -d` 一键发布到
+   `http://localhost:8080`（阅谱入口 `http://localhost:8080/reader.html`），
    也可把 `dist/` 原样上传任意静态站点（支持子路径）。
-3. 回归验收：`npm run verify`（需 Chromium；任务镜像已自带 Playwright 与浏览器缓存，
-   脚本会自动回退到全局安装）。查看 `verification/report.json` 中
-   `failedChecks === 0` 即达标。
+3. 回归验收（均需 Chromium；任务镜像已自带 Playwright 与浏览器缓存，脚本自动回退全局安装）：
+   - `npm run verify`：排练时钟谱台 76 项，查看 `verification/report.json` 的 `failedChecks === 0`；
+   - `npm run verify:reader`：连续阅谱入口 101 项，查看 `verification/reader-report.json`
+     的 `failedChecks === 0`。
+4. `npm run typecheck` 应零错误。

@@ -1,0 +1,255 @@
+/* 连续阅谱入口样式 —— 几何与 src/reader/layout.ts 的常量严格对应。 */
+
+body {
+  margin: 0;
+  background: #e8edf3;
+}
+
+.reader-root {
+  font: 15px/1.45 system-ui, -apple-system, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', 'WenQuanYi Zen Hei', sans-serif;
+  color: #242c3b;
+  background: #e8edf3;
+  min-height: 100vh;
+}
+
+.reader-root main {
+  padding: 10px 12px 18px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.reader-root h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.reader-root h2 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.reader-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.reader-root button,
+.reader-root select {
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid #7c889c;
+  border-radius: 5px;
+  background: #fff;
+  color: #242c3b;
+}
+
+.reader-root button {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reader-root button:disabled,
+.reader-root select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.reader-root .ctl {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #414c60;
+}
+
+.reader-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.reader-status output {
+  background: #fff;
+  border: 1px solid #9ca7bb;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+
+#cue-banner {
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  background: #fdf3e3;
+  border: 1px solid #ecc98f;
+  color: #7c4a08;
+}
+
+#cue-banner[data-generation='amended'] {
+  background: #e3f2f0;
+  border-color: #8fc4bf;
+  color: #0e4f4a;
+}
+
+.reader-root .error {
+  color: #9b1c1c;
+  background: #fdecec;
+  border: 1px solid #e6b3b3;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+#reader-stage {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* 阅谱区：宽度即实际可排内容宽度（660 / 340 CSS 像素），无内边距、无边框占宽。 */
+#reader-clip {
+  flex: 0 0 auto;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#reader-viewport {
+  overflow: hidden;
+  position: relative;
+}
+
+/* 每条谱行高固定 104px，与 layout.ts 的 LINE_H 一致；块间不留间隙，换行只看块宽累加。 */
+.score-line {
+  display: flex;
+  height: 104px;
+}
+
+/* 谱卡用 outline 画框：不占排版宽度，保证 border-box 下内容宽恰好为行宽算术所用值。
+   横向内边距为 0：107px 谱表在最窄 110px 卡内仍可完整绘制；12px 两侧留白由
+   卡头与口令行各自的 padding 承担，与 layout.ts 的 measureText()+24 算术一致。 */
+.cue-card {
+  box-sizing: border-box;
+  height: 104px;
+  padding: 4px 0 5px;
+  background: #fff;
+  outline: 1px solid #9ca7bb;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cue-card[data-locked='true'] {
+  outline: 3px solid #176d67;
+  outline-offset: -3px;
+  background: #e3f2f0;
+  z-index: 2;
+}
+
+.cue-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 2px;
+  padding: 0 12px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.cue-card-head b {
+  font-size: 13px;
+  color: #33405a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bar-no {
+  font-variant-numeric: tabular-nums;
+}
+
+.gen-tag {
+  flex: 0 0 auto;
+  font-size: 10px;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.gen-initial {
+  background: #eef1f6;
+  color: #55607a;
+}
+
+.gen-amended {
+  background: #176d67;
+  color: #fff;
+}
+
+.staff {
+  position: relative;
+  width: 107px;
+  height: 51px;
+  margin: 0 auto;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 7px,
+    #8994a2 7px 8px
+  );
+  border-radius: 2px;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.note {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #29313d;
+  border-radius: 50%;
+}
+
+/* 口令：16 CSS 像素系统无衬线，两侧各 12px 内边距，整块内绝不换行。 */
+.cue-line {
+  margin-top: auto;
+  padding: 0 12px;
+  font: 16px system-ui, -apple-system, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', 'WenQuanYi Zen Hei', sans-serif;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  color: #1f2838;
+}
+
+.cue-card[data-generation='amended'] .cue-line {
+  color: #0e4f4a;
+  font-weight: 600;
+}
+
+#hint-sheet {
+  flex: 1 1 220px;
+  min-width: 200px;
+  max-width: 300px;
+  background: #fff;
+  border: 1px dashed #9ca7bb;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  color: #414c60;
+}
+
+#hint-sheet ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+#hint-sheet li {
+  margin-bottom: 4px;
+}
